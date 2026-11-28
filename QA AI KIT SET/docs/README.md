@@ -1,0 +1,1 @@
+Beginner guides, one per script, in `docs\automation\<module>\<script>.md`. Use the template at `.github\skills\qa-automation-scripts\assets\script-guide.template.md`. Setup steps for the whole kit are in `START-HERE.md`.

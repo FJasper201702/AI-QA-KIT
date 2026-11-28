@@ -1,0 +1,11 @@
+node_modules/
+outbox/
+cache/
+scratch/
+evidence/
+quality-report/data/
+quality-report/output/
+*.env
+.env*
+knowledge/inbox/*
+!knowledge/inbox/README.md

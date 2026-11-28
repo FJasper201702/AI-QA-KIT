@@ -1,0 +1,17 @@
+{
+  "name": "ai-qa-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Project-neutral AI QA kit: skills, agent, bots and helpers for any project.",
+  "type": "commonjs",
+  "scripts": {
+    "setup": "node bots/setup.mjs",
+    "check": "node bots/setup.mjs check",
+    "ingest": "node bots/ingest.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "pdf-parse": "^1.1.1",
+    "playwright": "^1.64.1"
+  }
+}

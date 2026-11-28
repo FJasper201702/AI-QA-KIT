@@ -1,0 +1,41 @@
+{
+  "_note": "ONE place for everything project-specific. Fill it with: node bots/setup.mjs. No passwords or tokens here, ever.",
+  "configured": false,
+  "project": { "name": "", "type": "", "description": "" },
+  "tfs": {
+    "baseUrl": "",
+    "apiVersion": "5.0",
+    "testPlanId": 0,
+    "rootSuiteId": 0,
+    "workItemType": "Issue",
+    "statusField": "Custom.Status",
+    "allowSelfSignedTls": false,
+    "patEnv": "QA_ADO_PAT"
+  },
+  "app": {
+    "testUrl": "",
+    "userEnv": "QA_APP_USER",
+    "passEnv": "QA_APP_PASS",
+    "browserChannel": "chrome",
+    "login": {
+      "userSelector": "input[type=text], input[name*=user i], input[id*=user i]",
+      "passSelector": "input[type=password]",
+      "submitSelector": "button[type=submit]",
+      "afterLoginButtons": [],
+      "readySelector": "body",
+      "maxWaitMs": 120000
+    }
+  },
+  "workflow": {
+    "_note": "State/Status written to the ticket with the verdict comment. Change to match your TFS process.",
+    "fixOk": { "state": "Verified", "status": "Fixed Confirmed", "label": "FIX OK" },
+    "fixNotOk": { "state": "Ready", "status": "Fix Inadequate", "label": "NOT OK" },
+    "bugConfirmed": { "state": "Ready", "status": "Confirmed Bug(For Fixing)", "label": "Bug replicated" },
+    "notReplicated": { "state": "Ready", "status": "For Checking", "label": "Not replicated" }
+  },
+  "rules": {
+    "minutesPerTicketMin": 20,
+    "minutesPerTicketMax": 60,
+    "confirmBeforePost": true
+  }
+}
